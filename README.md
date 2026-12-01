@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/samira-abu-elhawa-34a917288"><img src="https://img.shields.io/badge/LinkedIn-Connect-B07A86?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Jerusalem-Israel-7A4656?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Jerusalem, Israel">
-  <img src="https://img.shields.io/badge/Open%20to-Junior%20roles%20%26%20internships-C58E9C?style=for-the-badge" alt="Open to junior roles and internships">
+  <a href="https://www.linkedin.com/in/samira-abu-elhawa-34a917288"><img src="https://img.shields.io/badge/LinkedIn-Connect-B07A86?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=7A4656" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Jerusalem-Israel-7A4656?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=B07A86" alt="Jerusalem, Israel">
+  <img src="https://img.shields.io/badge/Open%20to-Junior%20roles%20%26%20internships-C58E9C?style=for-the-badge&labelColor=7A4656" alt="Open to junior roles and internships">
 </p>
 
 ## 👩‍💻 About me
@@ -17,7 +17,7 @@ I enjoy working in teams, taking on new challenges, and sharing what I learn thr
 
 ## 🎓 Education
 
-**B.Sc. in Software Engineering**, Azrieli College of Engineering, Jerusalem (2022 – 2027)
+**B.Sc. in Software Engineering**, Azrieli College of Engineering, Jerusalem · 2022 – 2027<br>
 Relevant courses: OOP (Java), Data Structures, Algorithms, Operating Systems, Computer Networks, Database Systems, Web Programming, Machine Learning, Software Testing, Cryptography, Web Security
 
 ## 🛠️ Tech stack
@@ -39,13 +39,13 @@ Relevant courses: OOP (Java), Data Structures, Algorithms, Operating Systems, Co
 
 ## 💼 Experience
 
-**🤝 Mentor, QueenB Program** · 2024 – 2025
+**🤝 Mentor, QueenB Program** · 2024 – 2025<br>
 Taught HTML and JavaScript to 8th and 9th grade girls; the program ended in a hackathon where mentees built a student platform.
 
-**📚 Peer Tutor / Mentor, Azrieli College of Engineering** · 2023 – 2024, 2025 – 2026
+**📚 Peer Tutor / Mentor, Azrieli College of Engineering** · 2023 – 2024, 2025 – 2026<br>
 Tutored fellow students in programming, data structures and algorithmic problem solving.
 
-**🎯 Tutor, Perach Program, Jerusalem** · 2023 – 2024
+**🎯 Tutor, Perach Program, Jerusalem** · 2023 – 2024<br>
 One-on-one academic tutoring in a national volunteering program.
 
 ## 🌍 Languages
