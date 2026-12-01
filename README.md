@@ -5,9 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/samira-abu-elhawa-34a917288"><img src="https://img.shields.io/badge/LinkedIn-Connect-B07A86?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=7A4656" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Jerusalem-Israel-7A4656?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=B07A86" alt="Jerusalem, Israel">
-  <img src="https://img.shields.io/badge/Open%20to-Junior%20roles%20%26%20internships-C58E9C?style=for-the-badge&labelColor=7A4656" alt="Open to junior roles and internships">
+  <a href="https://www.linkedin.com/in/samira-abu-elhawa-34a917288"><img src="https://img.shields.io/badge/LinkedIn-Connect-B07A86?style=flat&logo=linkedin&logoColor=white&labelColor=7A4656" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Open%20to-Junior%20roles%20%26%20internships-C58E9C?style=flat&labelColor=7A4656" alt="Open to junior roles and internships">
 </p>
 
 ## 👩‍💻 About me
