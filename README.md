@@ -1,16 +1,57 @@
-## Hi there 👋
+<p align="center">
+  <img src="banner.svg" alt="Samira Abu El-hawa - Software Engineering Student" width="100%">
+  <br>
+  <img src="typing.svg" alt="Turning curiosity into code. Exploring AI, one project at a time." width="100%">
+</p>
 
-<!--
-**Samira812/Samira812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/samira-abu-elhawa-34a917288"><img src="https://img.shields.io/badge/LinkedIn-Connect-B07A86?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Jerusalem-Israel-7A4656?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Jerusalem, Israel">
+  <img src="https://img.shields.io/badge/Open%20to-Junior%20roles%20%26%20internships-C58E9C?style=for-the-badge" alt="Open to junior roles and internships">
+</p>
 
-Here are some ideas to get you started:
+## 👩‍💻 About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a final-year Software Engineering student at **Azrieli College of Engineering** in Jerusalem, passionate about learning, building software, and exploring **AI**.
+I enjoy working in teams, taking on new challenges, and sharing what I learn through mentoring and tutoring. I'm looking for a junior developer role or internship.
+
+## 🎓 Education
+
+**B.Sc. in Software Engineering**, Azrieli College of Engineering, Jerusalem (2022 – 2027)
+Relevant courses: OOP (Java), Data Structures, Algorithms, Operating Systems, Computer Networks, Database Systems, Web Programming, Machine Learning, Software Testing, Cryptography, Web Security
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <img src="tech.svg" alt="Tech stack" width="95%">
+</p>
+
+## 🚀 Featured projects
+
+<p align="center">
+  <img src="project1.svg" alt="Quake Away" width="49%">
+  <a href="https://github.com/Samira812/tournament-flow"><img src="project2.svg" alt="Chess Tournament Management System" width="49%"></a>
+  <img src="project3.svg" alt="Secure Client-Server Communication" width="49%">
+  <img src="project4.svg" alt="MediTrack" width="49%">
+  <img src="project5.svg" alt="AI Assistant Usage Prediction" width="49%">
+  <img src="project6.svg" alt="Web Security Memory Game" width="49%">
+</p>
+
+## 💼 Experience
+
+**🤝 Mentor, QueenB Program** · 2024 – 2025
+Taught HTML and JavaScript to 8th and 9th grade girls; the program ended in a hackathon where mentees built a student platform.
+
+**📚 Peer Tutor / Mentor, Azrieli College of Engineering** · 2023 – 2024, 2025 – 2026
+Tutored fellow students in programming, data structures and algorithmic problem solving.
+
+**🎯 Tutor, Perach Program, Jerusalem** · 2023 – 2024
+One-on-one academic tutoring in a national volunteering program.
+
+## 🌍 Languages
+
+Arabic (native) · Hebrew (good) · English (good)
+
+## 📫 Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/samira-abu-elhawa-34a917288)
