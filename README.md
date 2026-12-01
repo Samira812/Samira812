@@ -38,14 +38,14 @@ Relevant courses: OOP (Java), Data Structures, Algorithms, Operating Systems, Co
 
 ## 🛠️ Tech stack
 
-<p align="center">
-  <b>Languages</b><br>
-  <img src="https://skillicons.dev/icons?theme=light&i=java,python,c,cpp,js,html,css" alt="Languages"><br><br>
-  <b>Frameworks &amp; Data</b><br>
-  <img src="https://skillicons.dev/icons?theme=light&i=spring,react,nodejs,express,hibernate,mysql,sqlite,androidstudio" alt="Frameworks and data"><br><br>
-  <b>Tools</b><br>
-  <img src="https://skillicons.dev/icons?theme=light&i=git,github,idea,clion,androidstudio,postman" alt="Tools">
-</p>
+<b>LANGUAGES</b><br>
+<img src="https://skillicons.dev/icons?theme=light&i=java,python,c,cpp,js,html,css" alt="Languages"><br><br>
+
+<b>FRAMEWORKS &amp; DATA</b><br>
+<img src="https://skillicons.dev/icons?theme=light&i=spring,react,nodejs,express,hibernate,mysql,sqlite,androidstudio" alt="Frameworks and data"><br><br>
+
+<b>TOOLS</b><br>
+<img src="https://skillicons.dev/icons?theme=light&i=git,github,idea,clion,androidstudio,postman" alt="Tools">
 
 ## 🚀 Featured projects
 
