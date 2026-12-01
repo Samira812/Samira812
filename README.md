@@ -12,8 +12,25 @@
 
 ## 👩‍💻 About me
 
-I'm a final-year Software Engineering student at **Azrieli College of Engineering** in Jerusalem, passionate about learning, building software, and exploring **AI**.
-I enjoy working in teams, taking on new challenges, and sharing what I learn through mentoring and tutoring. I'm looking for a junior developer role or internship.
+```js
+const samira = {
+  name: "Samira Abu El-hawa",
+  role: "Final-Year Software Engineering Student",
+  college: "Azrieli College of Engineering, Jerusalem",
+  degree: "B.Sc. in Software Engineering (2022 – 2027)",
+
+  languages: ["Java", "JavaScript", "HTML"],
+  interests: ["AI", "Building Software", "Mentoring & Teaching"],
+  concepts: ["OOP", "Data Structures & Algorithms", "Operating Systems", "Computer Networks", "Databases", "Machine Learning", "Software Testing", "Cryptography", "Web Security"],
+  practices: ["Team Collaboration", "Mentoring", "Tutoring", "Problem Solving"],
+
+  experience: ["Mentor @ QueenB", "Peer Tutor @ Azrieli", "Tutor @ Perach"],
+  spokenLanguages: ["Arabic (native)", "Hebrew (good)", "English (good)"],
+
+  lookingFor: "Junior Developer role or Internship",
+  funFact: "I teach others to code, and learn the most while doing it 💡"
+};
+```
 
 ## 🎓 Education
 
