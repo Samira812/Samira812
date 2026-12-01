@@ -52,7 +52,7 @@ Relevant courses: OOP (Java), Data Structures, Algorithms, Operating Systems, Co
 <p align="center">
   <img src="project1.svg" alt="Quake Away" width="49%">
   <a href="https://github.com/Samira812/tournament-flow"><img src="project2.svg" alt="Chess Tournament Management System" width="49%"></a>
-  <img src="project3.svg" alt="Secure Client-Server Communication" width="49%">
+  <a href="https://github.com/Samira812/crypto-secure-channel"><img src="project3.svg" alt="Secure Client-Server Communication" width="49%"></a>
   <img src="project4.svg" alt="MediTrack" width="49%">
   <img src="project5.svg" alt="AI Assistant Usage Prediction" width="49%">
   <img src="project6.svg" alt="Web Security Memory Game" width="49%">
